@@ -1,0 +1,97 @@
+/* ==========================================================================
+   NutriTunsi - Print Stylesheet
+   Clean, high-legibility layout for recipe printing and browser Save-to-PDF
+   ========================================================================== */
+
+@media print {
+    /* Hide unwanted website chrome */
+    .navbar,
+    .footer,
+    .demo-role-bar,
+    .btn,
+    .toast-container,
+    .modal-backdrop,
+    .filter-bar,
+    .recipe-actions-bar,
+    .reviews-section,
+    .recipe-favorite-btn,
+    .print-hide {
+        display: none !important;
+    }
+
+    body {
+        background: #ffffff !important;
+        color: #111111 !important;
+        font-size: 12pt !important;
+        line-height: 1.5 !important;
+    }
+
+    .main-content {
+        padding-top: 0 !important;
+    }
+
+    .container {
+        max-width: 100% !important;
+        padding: 0 !important;
+        margin: 0 !important;
+    }
+
+    /* Print Header with Brand */
+    .print-only-header {
+        display: block !important;
+        border-bottom: 2px solid #174C35;
+        padding-bottom: 1rem;
+        margin-bottom: 2rem;
+    }
+
+    .print-brand {
+        font-size: 1.6rem;
+        font-weight: 800;
+        color: #174C35;
+    }
+
+    .print-brand-tagline {
+        font-size: 0.9rem;
+        color: #555555;
+    }
+
+    /* Recipe detail elements */
+    .recipe-detail-header h1 {
+        font-size: 20pt !important;
+        color: #174C35 !important;
+        margin-bottom: 0.5rem !important;
+    }
+
+    .recipe-print-image {
+        max-height: 280px;
+        width: 100%;
+        object-fit: cover;
+        border-radius: 8px;
+        margin-bottom: 1.5rem;
+    }
+
+    .nutrition-summary-box {
+        border: 1px solid #cccccc !important;
+        background: #fafafa !important;
+        padding: 1rem !important;
+        border-radius: 6px !important;
+        margin: 1.5rem 0 !important;
+    }
+
+    .ingredients-list, .instructions-list {
+        page-break-inside: avoid;
+    }
+
+    .instruction-step {
+        margin-bottom: 1rem !important;
+        page-break-inside: avoid;
+    }
+
+    a[href]::after {
+        content: none !important;
+    }
+}
+
+.print-only-header {
+    display: none;
+}
